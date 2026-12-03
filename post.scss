@@ -187,42 +187,24 @@ body:not(.pagelayout-course):not(.pagelayout-incourse) #page-content.row {
     background-color: #f3f6fb !important;
 }
 
-/* Icônes menu principal */
-li[data-key="home"] .nav-link::before {
-    font-family: "bootstrap-icons";
-    content: "\F424";
-    margin-right: 6px;
-}
-
-li[data-key="myhome"] .nav-link::before {
-    font-family: "bootstrap-icons";
-    content: "\F67A";
-    margin-right: 6px;
-}
-
-li[data-key="mycourses"] .nav-link::before {
-    font-family: "bootstrap-icons";
-    content: "\F8FE";
-    margin-right: 6px;
-}
-
-li[data-key="siteadminnode"] .nav-link::before {
-    font-family: "bootstrap-icons";
-    content: "\F3E2";
-    margin-right: 6px;
-}
-
-.courses-dropdown::before {
-    font-family: "bootstrap-icons";
-    content: "\F3FB";
-    margin-right: 6px;
-}
-
+/* Icônes menu principal (Font Awesome, déjà chargé par Moodle) */
+li[data-key="home"] .nav-link::before,
+li[data-key="myhome"] .nav-link::before,
+li[data-key="mycourses"] .nav-link::before,
+li[data-key="siteadminnode"] .nav-link::before,
+.courses-dropdown::before,
 .spaces-dropdown::before {
-    font-family: "bootstrap-icons";
-    content: "\F307";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900; /* style « solid » */
     margin-right: 6px;
 }
+
+li[data-key="home"] .nav-link::before          { content: "\f015"; } /* maison */
+li[data-key="myhome"] .nav-link::before        { content: "\f625"; } /* jauge (tableau de bord) */
+li[data-key="mycourses"] .nav-link::before     { content: "\f19d"; } /* toque de diplômé */
+li[data-key="siteadminnode"] .nav-link::before { content: "\f013"; } /* engrenage */
+.courses-dropdown::before                      { content: "\f009"; } /* grille de 4 carrés */
+.spaces-dropdown::before                       { content: "\f52a"; } /* porte fermée */
 
 /* FIX : scroll horizontal de 8px sur les pages de cours */
 .secondary-navigation {
