@@ -195,16 +195,41 @@ li[data-key="siteadminnode"] .nav-link::before,
 .courses-dropdown::before,
 .spaces-dropdown::before {
     font-family: "Font Awesome 6 Free";
-    font-weight: 900; /* style « solid » */
+    font-weight: 900;
+    /* style « solid » */
     margin-right: 6px;
 }
 
-li[data-key="home"] .nav-link::before          { content: "\f015"; } /* maison */
-li[data-key="myhome"] .nav-link::before        { content: "\f625"; } /* jauge (tableau de bord) */
-li[data-key="mycourses"] .nav-link::before     { content: "\f19d"; } /* toque de diplômé */
-li[data-key="siteadminnode"] .nav-link::before { content: "\f013"; } /* engrenage */
-.courses-dropdown::before                      { content: "\f009"; } /* grille de 4 carrés */
-.spaces-dropdown::before                       { content: "\f52a"; } /* porte fermée */
+li[data-key="home"] .nav-link::before {
+    content: "\f015";
+}
+
+/* maison */
+li[data-key="myhome"] .nav-link::before {
+    content: "\f625";
+}
+
+/* jauge (tableau de bord) */
+li[data-key="mycourses"] .nav-link::before {
+    content: "\f19d";
+}
+
+/* toque de diplômé */
+li[data-key="siteadminnode"] .nav-link::before {
+    content: "\f013";
+}
+
+/* engrenage */
+.courses-dropdown::before {
+    content: "\f009";
+}
+
+/* grille de 4 carrés */
+.spaces-dropdown::before {
+    content: "\f52a";
+}
+
+/* porte fermée */
 
 /* FIX : scroll horizontal de 8px sur les pages de cours */
 .secondary-navigation {
@@ -723,131 +748,122 @@ a.glossary.autolink.concept::after {
    7. CHAMPS PERSONNALISÉS DE COURS
    ============================================================ */
 
-.customfield_author::before {
-    content: "\f4d7";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_production::before {
-    content: "\f4de";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_review::before {
-    content: "\f8c8";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_cible::before {
-    content: "\f4cf";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_date::before {
-    content: "\F1FD";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_maj::before {
-    content: "\f116";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_duree::before {
-    content: "\f291";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_preriquisite::before {
-    content: "\F5F9";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_license::before {
-    content: "\f7e7";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_citation::before {
-    content: "\f6b0";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_doi::before {
-    content: "\f602";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_ob::before {
-    content: "\F4B5";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_students::before {
-    content: "\F4DC";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_ia::before {
-    content: "\F2ED";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_resp::before {
-    content: "\F4D4";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_video::before {
-    content: "\F678";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
-.customfield_contact::before {
-    content: "\F32C";
-    font-family: 'bootstrap-icons';
-    display: inline-block;
-    margin-right: 5px;
-}
-
+/* Icônes des champs personnalisés de cours (Font Awesome, déjà chargé par Moodle) */
+.customfield_author::before,
+.customfield_production::before,
+.customfield_review::before,
+.customfield_cible::before,
+.customfield_date::before,
+.customfield_maj::before,
+.customfield_duree::before,
+.customfield_preriquisite::before,
+.customfield_license::before,
+.customfield_citation::before,
+.customfield_doi::before,
+.customfield_ob::before,
+.customfield_students::before,
+.customfield_ia::before,
+.customfield_resp::before,
+.customfield_video::before,
+.customfield_contact::before,
 .customfield_illustration::before {
-    content: "\F604";
-    font-family: 'bootstrap-icons';
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    /* style « solid » */
     display: inline-block;
     margin-right: 5px;
 }
+
+.customfield_author::before {
+    content: "\f2bd";
+}
+
+/* personne dans un cercle */
+.customfield_production::before {
+    content: "\f5ae";
+}
+
+/* règle et crayon */
+.customfield_review::before {
+    content: "\f4fc";
+}
+
+/* personne validée (relecture) */
+.customfield_cible::before {
+    content: "\f0c0";
+}
+
+/* groupe de personnes */
+.customfield_date::before {
+    content: "\f133";
+}
+
+/* calendrier */
+.customfield_maj::before {
+    content: "\f021";
+}
+
+/* flèches de mise à jour */
+.customfield_duree::before {
+    content: "\f017";
+}
+
+/* horloge */
+.customfield_preriquisite::before {
+    content: "\f0ae";
+}
+
+/* liste cochée */
+.customfield_license::before {
+    content: "\f24e";
+}
+
+/* balance */
+.customfield_citation::before {
+    content: "\f10e";
+}
+
+/* guillemets */
+.customfield_doi::before {
+    content: "\f0c1";
+}
+
+/* lien */
+.customfield_ob::before {
+    content: "\f0a3";
+}
+
+/* certificat */
+.customfield_students::before {
+    content: "\f501";
+}
+
+/* diplômé */
+.customfield_ia::before {
+    content: "\f544";
+}
+
+/* robot */
+.customfield_resp::before {
+    content: "\f508";
+}
+
+/* personne en costume (responsable) */
+.customfield_video::before {
+    content: "\f03d";
+}
+
+/* caméra */
+.customfield_contact::before {
+    content: "\f0e0";
+}
+
+/* enveloppe */
+.customfield_illustration::before {
+    content: "\f03e";
+}
+
+/* image */
 
 /* Champs à masquer sur la page de cours */
 .customfield_catalogue {
